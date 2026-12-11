@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" role="img" aria-labelledby="profileTitle profileDesc">
+  <title id="profileTitle">Profile Picture Placeholder</title>
+  <desc id="profileDesc">Minimalist developer portrait placeholder in dark navy and light blue tones</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a192f" />
+      <stop offset="55%" stop-color="#112240" />
+      <stop offset="100%" stop-color="#1d3b6b" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <radialGradient id="glowGrad" cx="50%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="420" height="420" rx="28" fill="url(#bgGrad)" />
+  <circle cx="210" cy="180" r="170" fill="url(#glowGrad)" />
+
+  <!-- Subtle architectural grid -->
+  <g stroke="#38bdf8" stroke-opacity="0.08" stroke-width="1">
+    <line x1="0" y1="84" x2="420" y2="84" />
+    <line x1="0" y1="168" x2="420" y2="168" />
+    <line x1="0" y1="252" x2="420" y2="252" />
+    <line x1="0" y1="336" x2="420" y2="336" />
+    <line x1="84" y1="0" x2="84" y2="420" />
+    <line x1="168" y1="0" x2="168" y2="420" />
+    <line x1="252" y1="0" x2="252" y2="420" />
+    <line x1="336" y1="0" x2="336" y2="420" />
+  </g>
+
+  <!-- Abstract ring -->
+  <circle cx="210" cy="168" r="98" fill="none" stroke="url(#accentGrad)" stroke-width="2" stroke-dasharray="10 8" opacity="0.55" />
+
+  <!-- Stylized silhouette -->
+  <circle cx="210" cy="160" r="56" fill="#e2e8f0" />
+  <path d="M110 354 C114 276, 158 242, 210 242 C262 242, 306 276, 310 354 Z" fill="#e2e8f0" />
+  <path d="M158 256 L210 296 L262 256" fill="none" stroke="#0f172a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.22" />
+
+  <!-- Developer code tag pill -->
+  <rect x="132" y="346" width="156" height="36" rx="18" fill="#0f2544" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1.5" />
+  <text x="210" y="369" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600" fill="#7dd3fc">&lt;B.Tech CSE /&gt;</text>
+</svg>

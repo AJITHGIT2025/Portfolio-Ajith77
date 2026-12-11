@@ -1,0 +1,17 @@
+{
+  "name": "portfolio-admin-server",
+  "version": "1.0.0",
+  "description": "Secure Express authentication and portfolio management backend for B.Tech CSE resume website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "hash-password": "node hash-password.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^2.0.0"
+  }
+}

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" role="img" aria-labelledby="taTitle taDesc">
+  <title id="taTitle">Intelligent Urban Traffic Analytics Illustration</title>
+  <desc id="taDesc">AI-based adaptive traffic signal telemetry dashboard illustration</desc>
+  <defs>
+    <linearGradient id="taBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#081529" />
+      <stop offset="100%" stop-color="#0f294d" />
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="380" fill="url(#taBg)" />
+
+  <!-- Road Intersection Grid -->
+  <g opacity="0.22">
+    <rect x="0" y="160" width="640" height="60" fill="#38bdf8" />
+    <rect x="280" y="0" width="80" height="380" fill="#38bdf8" />
+  </g>
+  <line x1="0" y1="190" x2="640" y2="190" stroke="#7dd3fc" stroke-dasharray="14 10" stroke-width="2" opacity="0.4" />
+  <line x1="320" y1="0" x2="320" y2="380" stroke="#7dd3fc" stroke-dasharray="14 10" stroke-width="2" opacity="0.4" />
+
+  <!-- AI Detection Boxes -->
+  <rect x="92" y="168" width="68" height="36" rx="6" fill="#0ea5e9" fill-opacity="0.2" stroke="#38bdf8" stroke-width="2" />
+  <text x="126" y="160" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#7dd3fc">CAR 0.96</text>
+
+  <rect x="430" y="170" width="84" height="38" rx="6" fill="#34d399" fill-opacity="0.18" stroke="#34d399" stroke-width="2" />
+  <text x="472" y="162" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#6ee7b7">BUS 0.93</text>
+
+  <rect x="294" y="64" width="52" height="58" rx="6" fill="#38bdf8" fill-opacity="0.2" stroke="#38bdf8" stroke-width="2" />
+  <text x="320" y="56" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#7dd3fc">LANE N</text>
+
+  <!-- Adaptive Signal Widget -->
+  <rect x="44" y="42" width="194" height="102" rx="12" fill="#0a192f" stroke="#254777" stroke-width="1.5" />
+  <text x="60" y="68" font-family="sans-serif" font-size="12" font-weight="700" fill="#e2e8f0">Adaptive Signal AI</text>
+  <text x="60" y="90" font-family="ui-monospace, monospace" font-size="11" fill="#7dd3fc">Density: 78%  |  Wait: -32%</text>
+  <circle cx="72" cy="118" r="8" fill="#334155" />
+  <circle cx="98" cy="118" r="8" fill="#334155" />
+  <circle cx="124" cy="118" r="8" fill="#34d399" />
+  <text x="144" y="122" font-family="ui-monospace, monospace" font-size="11" fill="#6ee7b7">GREEN 38s</text>
+
+  <!-- Telemetry Sparkline Card -->
+  <rect x="394" y="246" width="204" height="96" rx="12" fill="#0a192f" stroke="#254777" stroke-width="1.5" />
+  <text x="412" y="270" font-family="sans-serif" font-size="12" font-weight="700" fill="#e2e8f0">Queue Throughput</text>
+  <polyline points="412,320 444,306 476,312 508,288 540,292 576,272" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="576" cy="272" r="4.5" fill="#7dd3fc" />
+</svg>

@@ -1,0 +1,193 @@
+{
+  "profile": {
+    "name": "Ajith C",
+    "initials": "AC",
+    "title": "B.Tech Computer Science Student",
+    "greeting": "Hello, I'm",
+    "availability": "Available for Software Engineering Internships",
+    "heroSummary": "Passionate about designing efficient software systems, solving complex algorithmic challenges, and building clean, responsive web applications that create measurable real-world impact.",
+    "aboutParagraph1": "I am a dedicated B.Tech Computer Science and Engineering undergraduate with a strong foundation in software development, data structures, algorithms, and database systems. I enjoy translating complex technical problems into reliable, maintainable code.",
+    "aboutParagraph2": "My core interests span full-stack web engineering, problem-solving in C++ and Python, and applying machine learning and systems optimization to practical domains—from online coding platforms to intelligent urban mobility and multimedia compression.",
+    "location": "Bengaluru, Karnataka, India",
+    "degree": "B.Tech in Computer Science & Engineering",
+    "focus": "Software Engineering & Full-Stack Web"
+  },
+  "contact": {
+    "email": "ajith.c@example.edu",
+    "github": "https://github.com/ajithc-dev",
+    "linkedin": "https://www.linkedin.com/in/ajithc-dev",
+    "availabilityNote": "Open to SDE Internships & Collaborative Projects"
+  },
+  "education": [
+    {
+      "id": "edu-1",
+      "degree": "Bachelor of Technology (B.Tech) in Computer Science & Engineering",
+      "institution": "ABC Institute of Technology & Engineering",
+      "years": "2023 – 2027 (Pursuing)",
+      "score": "CGPA: 8.85 / 10.0",
+      "description": "Core coursework in Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Computer Networks, and Software Engineering.",
+      "coursework": ["DSA", "DBMS", "OS", "Computer Networks"],
+      "featured": true
+    },
+    {
+      "id": "edu-2",
+      "degree": "Higher Secondary Education (Class XII — Science)",
+      "institution": "National Senior Secondary Public School",
+      "years": "2021 – 2023",
+      "score": "Percentage: 94.2%",
+      "description": "Physics, Chemistry, Mathematics, and Computer Science with distinction in programming labs.",
+      "coursework": [],
+      "featured": false
+    },
+    {
+      "id": "edu-3",
+      "degree": "Secondary School Certificate (Class X)",
+      "institution": "National Senior Secondary Public School",
+      "years": "2020 – 2021",
+      "score": "Percentage: 95.6%",
+      "description": "Completed foundational secondary studies with top academic merit recognition.",
+      "coursework": [],
+      "featured": false
+    }
+  ],
+  "skills": [
+    {
+      "id": "cat-prog",
+      "category": "Programming",
+      "subtitle": "Systems & algorithmic languages",
+      "icon": "bi-code-square",
+      "items": [
+        { "name": "C++", "level": 90 },
+        { "name": "Python", "level": 88 },
+        { "name": "Java", "level": 82 },
+        { "name": "C", "level": 85 }
+      ]
+    },
+    {
+      "id": "cat-web",
+      "category": "Web Development",
+      "subtitle": "Responsive UI & interactive frontend",
+      "icon": "bi-window-sidebar",
+      "items": [
+        { "name": "HTML5", "level": 94 },
+        { "name": "CSS3", "level": 90 },
+        { "name": "JavaScript (ES6+)", "level": 86 },
+        { "name": "Bootstrap 5", "level": 90 }
+      ]
+    },
+    {
+      "id": "cat-db",
+      "category": "Database",
+      "subtitle": "Relational schema design & querying",
+      "icon": "bi-database-fill",
+      "items": [
+        { "name": "MySQL", "level": 86 },
+        { "name": "SQL (Joins, Indexing, Normalization)", "level": 88 }
+      ]
+    },
+    {
+      "id": "cat-tools",
+      "category": "Developer Tools",
+      "subtitle": "Version control & modern workflows",
+      "icon": "bi-tools",
+      "items": [
+        { "name": "Git", "level": 88 },
+        { "name": "GitHub", "level": 90 },
+        { "name": "VS Code", "level": 95 }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "code-arena",
+      "category": "Full-Stack Web",
+      "title": "CODE ARENA – Online Programming Practice Platform",
+      "description": "Interactive coding practice web platform with curated algorithmic problem sets, automated test-case validation, submission history tracking, and real-time performance leaderboards.",
+      "image": "assets/images/project-code-arena.svg",
+      "tech": ["HTML5", "CSS3", "JavaScript", "Bootstrap", "MySQL", "C++"],
+      "github": "https://github.com/ajithc-dev/code-arena",
+      "highlights": [
+        "Split-pane problem statement and code workspace designed for distraction-free practice.",
+        "Automated test-case evaluation workflow reporting execution latency and pass/fail breakdown.",
+        "Relational MySQL schema storing user submissions, problem difficulty tags, and leaderboard metrics."
+      ]
+    },
+    {
+      "id": "traffic-ai",
+      "category": "AI & Computer Vision",
+      "title": "Intelligent Urban Traffic Analytics – AI-Based Adaptive Traffic Signal System",
+      "description": "Computer-vision traffic management system that detects lane-wise vehicle density from live camera feeds and dynamically optimizes signal green-phase timings to reduce urban congestion.",
+      "image": "assets/images/project-traffic-ai.svg",
+      "tech": ["Python", "OpenCV", "Machine Learning", "SQL", "JavaScript"],
+      "github": "https://github.com/ajithc-dev/intelligent-urban-traffic-analytics",
+      "highlights": [
+        "Real-time vehicle detection and lane density scoring using Python and OpenCV.",
+        "Adaptive signal timing algorithm prioritizing high-congestion lanes over static timers.",
+        "Live telemetry dashboard summarizing intersection throughput and congestion trends."
+      ]
+    },
+    {
+      "id": "hevc-system",
+      "category": "Multimedia Systems",
+      "title": "HEVC-Based Video Compression and Quality Analysis System",
+      "description": "High-efficiency video encoding and benchmarking suite analyzing H.265/HEVC bitrate reduction against objective perceptual quality metrics including PSNR and SSIM across multiple QP presets.",
+      "image": "assets/images/project-hevc.svg",
+      "tech": ["C++", "Python", "H.265 / HEVC", "FFmpeg"],
+      "github": "https://github.com/ajithc-dev/hevc-video-quality-analysis",
+      "highlights": [
+        "Automated encoding pipelines across varying Quantization Parameters (QP 22–37).",
+        "Objective quality evaluation computing frame-level PSNR and Structural Similarity (SSIM).",
+        "Comparative bitrate reduction plots demonstrating ~40% bandwidth savings over legacy codecs."
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cert-1",
+      "issuer": "NPTEL / Coursera",
+      "year": "2025",
+      "title": "Data Structures & Algorithms in C++",
+      "description": "Mastered graphs, dynamic programming, trees, and asymptotic complexity analysis with hands-on algorithmic implementations.",
+      "credentialId": "CERT-DSA-2025",
+      "icon": "bi-diagram-2-fill"
+    },
+    {
+      "id": "cert-2",
+      "issuer": "Oracle Academy / HackerRank",
+      "year": "2025",
+      "title": "Database Design & SQL Programming",
+      "description": "Focused on relational modeling, normalization, complex subqueries, indexing, and transaction management in MySQL.",
+      "credentialId": "CERT-SQL-2025",
+      "icon": "bi-database-check"
+    },
+    {
+      "id": "cert-3",
+      "issuer": "freeCodeCamp",
+      "year": "2024",
+      "title": "Responsive Web Design & JavaScript",
+      "description": "Completed 300+ hours of semantic HTML5, modern CSS Grid/Flexbox, accessibility, and DOM-driven JavaScript applications.",
+      "credentialId": "CERT-WEB-2024",
+      "icon": "bi-code-slash"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ach-1",
+      "title": "National Hackathon Finalist",
+      "description": "Shortlisted among top teams for building an adaptive urban traffic optimization prototype during a 36-hour engineering sprint.",
+      "icon": "bi-award-fill"
+    },
+    {
+      "id": "ach-2",
+      "title": "500+ Coding Problems Solved",
+      "description": "Solved over 500 algorithmic challenges across LeetCode, HackerRank, and CodeChef in C++ and Python.",
+      "icon": "bi-lightning-charge-fill"
+    },
+    {
+      "id": "ach-3",
+      "title": "Academic Excellence & Dean's List",
+      "description": "Maintained top-5% departmental standing throughout B.Tech Computer Science semesters (8.85 CGPA).",
+      "icon": "bi-stars"
+    }
+  ]
+}

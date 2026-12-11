@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal resume and developer portfolio of Ajith C, a B.Tech Computer Science student specializing in software development, algorithms, web technologies, and AI systems."
+  />
+  <meta
+    name="keywords"
+    content="B.Tech Computer Science, Software Developer Portfolio, Resume, C++, Python, Java, Web Development, Projects"
+  />
+  <meta name="author" content="Ajith C" />
+  <meta name="theme-color" content="#0a192f" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:title" content="Ajith C | B.Tech Computer Science Student & Developer" />
+  <meta
+    property="og:description"
+    content="Explore the resume, technical skills, projects, and certifications of Ajith C, B.Tech Computer Science student."
+  />
+  <meta property="og:type" content="website" />
+
+  <title>Ajith C | B.Tech Computer Science Student — Portfolio &amp; Resume</title>
+
+  <!-- Inline SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a192f'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='28' fill='%2338bdf8'%3EAC%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Preconnect & Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap 5 CSS & Bootstrap Icons -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Accessibility Skip Link -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =========================================================
+       A. STICKY NAVIGATION BAR
+       CUSTOMIZE: Update brand name, nav links, and resume path.
+       ========================================================= -->
+  <header class="site-header sticky-top" id="siteHeader">
+    <nav class="navbar navbar-expand-lg navbar-dark" aria-label="Primary Navigation">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+          <span class="brand-mark" aria-hidden="true">AC</span>
+          <span class="brand-text">Ajith C</span>
+        </a>
+
+        <button
+          class="navbar-toggler border-0 shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#primaryNavbar"
+          aria-controls="primaryNavbar"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="primaryNavbar">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1 mb-3 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#education">Education</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#certifications">Certifications</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+
+          <!-- Download Resume CTA -->
+          <div class="ms-lg-3">
+            <a
+              href="assets/resume.pdf"
+              download="Ajith_C_Resume.pdf"
+              class="btn btn-sky btn-sm px-3 py-2 d-inline-flex align-items-center gap-2"
+              id="downloadResumeBtn"
+            >
+              <i class="bi bi-download" aria-hidden="true"></i>
+              <span>Download Resume</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         B. HERO SECTION
+         CUSTOMIZE: Name, title, short bio, profile image, links.
+         ========================================================= -->
+    <section id="home" class="hero-section">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container position-relative">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7">
+            <div class="hero-badge mb-3 reveal">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Available for Software Engineering Internships</span>
+            </div>
+
+            <p class="hero-greeting mb-2 reveal">Hello, I'm</p>
+            <h1 class="hero-name mb-2 reveal">Ajith C</h1>
+            <h2 class="hero-title mb-4 reveal">B.Tech Computer Science Student</h2>
+
+            <p class="hero-summary mb-4 reveal">
+              Passionate about designing efficient software systems, solving complex algorithmic
+              challenges, and building clean, responsive web applications that create measurable
+              real-world impact.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 mb-4 reveal">
+              <a href="#projects" class="btn btn-sky btn-lg px-4 d-inline-flex align-items-center gap-2">
+                <span>View My Projects</span>
+                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a href="#contact" class="btn btn-outline-sky btn-lg px-4 d-inline-flex align-items-center gap-2">
+                <i class="bi bi-envelope" aria-hidden="true"></i>
+                <span>Contact Me</span>
+              </a>
+            </div>
+
+            <!-- Social Links -->
+            <div class="hero-socials d-flex align-items-center gap-3 reveal" aria-label="Social Media Links">
+              <span class="social-label">Connect:</span>
+              <a
+                href="https://github.com/ajithc-dev"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-btn"
+                aria-label="Visit GitHub profile"
+                title="GitHub"
+              >
+                <i class="bi bi-github" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/ajithc-dev"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-btn"
+                aria-label="Visit LinkedIn profile"
+                title="LinkedIn"
+              >
+                <i class="bi bi-linkedin" aria-hidden="true"></i>
+              </a>
+              <a
+                href="mailto:ajith.c@example.edu"
+                class="social-icon-btn"
+                aria-label="Send an email to Ajith C"
+                title="Email"
+              >
+                <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Profile Picture Placeholder -->
+          <div class="col-lg-5 text-center reveal">
+            <div class="profile-frame mx-auto">
+              <img
+                src="assets/images/profile-avatar.svg"
+                alt="Portrait placeholder of Ajith C, B.Tech Computer Science student"
+                class="profile-img img-fluid"
+                width="380"
+                height="380"
+              />
+              <div class="profile-chip profile-chip-top">
+                <i class="bi bi-code-slash text-sky" aria-hidden="true"></i>
+                <span>Full-Stack &amp; AI</span>
+              </div>
+              <div class="profile-chip profile-chip-bottom">
+                <i class="bi bi-mortarboard-fill text-sky" aria-hidden="true"></i>
+                <span>CSE '27</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         C. ABOUT ME SECTION
+         CUSTOMIZE: Bio text, location, degree, email.
+         ========================================================= -->
+    <section id="about" class="section-padding section-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01. About Me</span>
+          <h2 class="section-title">Engineering Solutions with Clarity &amp; Purpose</h2>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-7 reveal">
+            <div class="surface-card h-100 p-4 p-lg-5">
+              <h3 class="h4 fw-bold text-navy mb-3">Professional Summary</h3>
+              <p class="text-secondary-ink mb-3">
+                I am a dedicated <strong>B.Tech Computer Science and Engineering</strong> undergraduate
+                with a strong foundation in software development, data structures, algorithms, and
+                database systems. I enjoy translating complex technical problems into reliable,
+                maintainable code.
+              </p>
+              <p class="text-secondary-ink mb-4">
+                My core interests span <strong>full-stack web engineering</strong>,
+                <strong>problem-solving in C++ and Python</strong>, and applying machine learning
+                and systems optimization to practical domains—from online coding platforms to
+                intelligent urban mobility and multimedia compression.
+              </p>
+
+              <div class="d-flex flex-wrap gap-2">
+                <span class="interest-pill"><i class="bi bi-terminal me-1" aria-hidden="true"></i>Software Development</span>
+                <span class="interest-pill"><i class="bi bi-diagram-3 me-1" aria-hidden="true"></i>Problem Solving</span>
+                <span class="interest-pill"><i class="bi bi-cpu me-1" aria-hidden="true"></i>Applied AI &amp; Systems</span>
+                <span class="interest-pill"><i class="bi bi-layers me-1" aria-hidden="true"></i>Clean Architecture</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5 reveal">
+            <div class="surface-card h-100 p-4 p-lg-5 d-flex flex-column justify-content-between">
+              <div>
+                <h3 class="h4 fw-bold text-navy mb-4">Quick Profile</h3>
+
+                <ul class="list-unstyled info-list mb-4">
+                  <li class="info-item">
+                    <span class="info-icon"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i></span>
+                    <div>
+                      <span class="info-label">Location</span>
+                      <p class="info-value mb-0">Bengaluru, Karnataka, India</p>
+                    </div>
+                  </li>
+                  <li class="info-item">
+                    <span class="info-icon"><i class="bi bi-mortarboard-fill" aria-hidden="true"></i></span>
+                    <div>
+                      <span class="info-label">Degree</span>
+                      <p class="info-value mb-0">B.Tech in Computer Science &amp; Engineering</p>
+                    </div>
+                  </li>
+                  <li class="info-item">
+                    <span class="info-icon"><i class="bi bi-envelope-fill" aria-hidden="true"></i></span>
+                    <div>
+                      <span class="info-label">Email</span>
+                      <p class="info-value mb-0">
+                        <a href="mailto:ajith.c@example.edu" class="link-navy">ajith.c@example.edu</a>
+                      </p>
+                    </div>
+                  </li>
+                  <li class="info-item mb-0">
+                    <span class="info-icon"><i class="bi bi-briefcase-fill" aria-hidden="true"></i></span>
+                    <div>
+                      <span class="info-label">Focus</span>
+                      <p class="info-value mb-0">Software Engineering &amp; Full-Stack Web</p>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+
+              <a href="#contact" class="btn btn-navy w-100 py-2">
+                Let's Collaborate <i class="bi bi-arrow-up-right ms-1" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         D. EDUCATION SECTION
+         CUSTOMIZE: College names, years, CGPA / percentages.
+         ========================================================= -->
+    <section id="education" class="section-padding section-soft">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02. Education</span>
+          <h2 class="section-title">Academic Background</h2>
+          <p class="section-subtitle">
+            Strong academic grounding in computer science fundamentals, mathematics, and engineering.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Education Card 1 -->
+          <div class="col-lg-6 reveal">
+            <article class="edu-card edu-card-featured h-100">
+              <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+                <span class="edu-year-badge">2023 – 2027 (Pursuing)</span>
+                <span class="edu-score-badge">CGPA: 8.85 / 10.0</span>
+              </div>
+              <h3 class="edu-degree">Bachelor of Technology (B.Tech) in Computer Science &amp; Engineering</h3>
+              <p class="edu-institution">
+                <i class="bi bi-building me-2 text-sky-dark" aria-hidden="true"></i>
+                ABC Institute of Technology &amp; Engineering
+              </p>
+              <p class="edu-desc">
+                Core coursework in Data Structures &amp; Algorithms, Object-Oriented Programming,
+                Database Management Systems, Operating Systems, Computer Networks, and Software Engineering.
+              </p>
+              <div class="d-flex flex-wrap gap-2 mt-3">
+                <span class="tech-tag">DSA</span>
+                <span class="tech-tag">DBMS</span>
+                <span class="tech-tag">OS</span>
+                <span class="tech-tag">Computer Networks</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- Education Cards 2 & 3 -->
+          <div class="col-lg-6 d-flex flex-column gap-4">
+            <article class="edu-card reveal">
+              <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
+                <span class="edu-year-badge">2021 – 2023</span>
+                <span class="edu-score-badge">Percentage: 94.2%</span>
+              </div>
+              <h3 class="edu-degree">Higher Secondary Education (Class XII — Science)</h3>
+              <p class="edu-institution mb-2">
+                <i class="bi bi-building me-2 text-sky-dark" aria-hidden="true"></i>
+                National Senior Secondary Public School
+              </p>
+              <p class="edu-desc mb-0">
+                Physics, Chemistry, Mathematics, and Computer Science with distinction in programming labs.
+              </p>
+            </article>
+
+            <article class="edu-card reveal">
+              <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
+                <span class="edu-year-badge">2020 – 2021</span>
+                <span class="edu-score-badge">Percentage: 95.6%</span>
+              </div>
+              <h3 class="edu-degree">Secondary School Certificate (Class X)</h3>
+              <p class="edu-institution mb-2">
+                <i class="bi bi-building me-2 text-sky-dark" aria-hidden="true"></i>
+                National Senior Secondary Public School
+              </p>
+              <p class="edu-desc mb-0">
+                Completed foundational secondary studies with top academic merit recognition.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         E. TECHNICAL SKILLS SECTION
+         CUSTOMIZE: Skill proficiency levels or add new badges.
+         ========================================================= -->
+    <section id="skills" class="section-padding section-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03. Technical Skills</span>
+          <h2 class="section-title">Languages, Frameworks &amp; Tools</h2>
+          <p class="section-subtitle">
+            Core technologies I work with to build reliable software, databases, and web applications.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Programming -->
+          <div class="col-md-6 reveal">
+            <div class="skill-card h-100">
+              <div class="skill-card-header">
+                <span class="skill-category-icon"><i class="bi bi-code-square" aria-hidden="true"></i></span>
+                <div>
+                  <h3 class="h5 fw-bold text-navy mb-0">Programming</h3>
+                  <span class="small text-secondary-ink">Systems &amp; algorithmic languages</span>
+                </div>
+              </div>
+
+              <div class="skill-bars mt-4">
+                <div class="skill-meter">
+                  <div class="d-flex justify-content-between mb-1">
+                    <span class="skill-name">C++</span>
+                    <span class="skill-percent">90%</span>
+                  </div>
+                  <div class="progress skill-progress" role="progressbar" aria-label="C++ proficiency" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar" data-width="90%"></div>
+                  </div>
+                </div>
+
+                <div class="skill-meter">
+                  <div class="d-flex justify-content-between mb-1">
+                    <span class="skill-name">Python</span>
+                    <span class="skill-percent">88%</span>
+                  </div>
+                  <div class="progress skill-progress" role="progressbar" aria-label="Python proficiency" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar" data-width="88%"></div>
+                  </div>
+                </div>
+
+                <div class="skill-meter">
+                  <div class="d-flex justify-content-between mb-1">
+                    <span class="skill-name">Java</span>
+                    <span class="skill-percent">82%</span>
+                  </div>
+                  <div class="progress skill-progress" role="progressbar" aria-label="Java proficiency" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar" data-width="82%"></div>
+                  </div>
+                </div>
+
+                <div class="skill-meter mb-0">
+                  <div class="d-flex justify-content-between mb-1">
+                    <span class="skill-name">C</span>
+                    <span class="skill-percent">85%</span>
+                  </div>
+                  <div class="progress skill-progress" role="progressbar" aria-label="C proficiency" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar" data-width="85%"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="skill-badges mt-4">
+                <span class="skill-badge">C</span>
+                <span class="skill-badge">C++</span>
+                <span class="skill-badge">Java</span>
+                <span class="skill-badge">Python</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Web Development -->
+          <div class="col-md-6 reveal">
+            <div class="skill-card h-100">
+              <div class="skill-card-header">
+                <span class="skill-category-icon"><i class="bi bi-window-sidebar" aria-hidden="true"></i></span>
+                <div>
+                  <h3 class="h5 fw-bold text-navy mb-0">Web Development</h3>
+                  <span class="small text-secondary-ink">Responsive UI &amp; interactive frontend</span>
+                </div>
+              </div>
+
+              <div class="skill-bars mt-4">
+                <div class="skill-meter">
+                  <div class="d-flex justify-content-between mb-1">
+                    <span class="skill-name">HTML5</span>
+                    <span class="skill-percent">94%</span>
+                  </div>
+                  <div class="progress skill-progress" role="progressbar" aria-label="HTML5 proficiency" aria-valuenow="94" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar" data-width="94%"></div>
+                  </div>
+                </div>
+
+                <div class="skill-meter">
+                  <div class="d-flex justify-content-between mb-1">
+                    <span class="skill-name">CSS3</span>
+                    <span class="skill-percent">90%</span>
+                  </div>
+                  <div class="progress skill-progress" role="progressbar" aria-label="CSS3 proficiency" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar" data-width="90%"></div>
+                  </div>
+                </div>
+
+                <div class="skill-meter">
+                  <div class="d-flex justify-content-between mb-1">
+                    <span class="skill-name">JavaScript (ES6+)</span>
+                    <span class="skill-percent">86%</span>
+                  </div>
+                  <div class="progress skill-progress" role="progressbar" aria-label="JavaScript proficiency" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar" data-width="86%"></div>
+                  </div>
+                </div>
+
+                <div class="skill-meter mb-0">
+                  <div class="d-flex justify-content-between mb-1">
+                    <span class="skill-name">Bootstrap 5</span>
+                    <span class="skill-percent">90%</span>
+                  </div>
+                  <div class="progress skill-progress" role="progressbar" aria-label="Bootstrap proficiency" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar" data-width="90%"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="skill-badges mt-4">
+                <span class="skill-badge">HTML</span>
+                <span class="skill-badge">CSS</span>
+                <span class="skill-badge">JavaScript</span>
+                <span class="skill-badge">Bootstrap</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Database -->
+          <div class="col-md-6 reveal">
+            <div class="skill-card h-100">
+              <div class="skill-card-header">
+                <span class="skill-category-icon"><i class="bi bi-database-fill" aria-hidden="true"></i></span>
+                <div>
+                  <h3 class="h5 fw-bold text-navy mb-0">Database</h3>
+                  <span class="small text-secondary-ink">Relational schema design &amp; querying</span>
+                </div>
+              </div>
+
+              <div class="skill-bars mt-4">
+                <div class="skill-meter">
+                  <div class="d-flex justify-content-between mb-1">
+                    <span class="skill-name">MySQL</span>
+                    <span class="skill-percent">86%</span>
+                  </div>
+                  <div class="progress skill-progress" role="progressbar" aria-label="MySQL proficiency" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar" data-width="86%"></div>
+                  </div>
+                </div>
+
+                <div class="skill-meter mb-0">
+                  <div class="d-flex justify-content-between mb-1">
+                    <span class="skill-name">SQL (Joins, Indexing, Normalization)</span>
+                    <span class="skill-percent">88%</span>
+                  </div>
+                  <div class="progress skill-progress" role="progressbar" aria-label="SQL proficiency" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar" data-width="88%"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="skill-badges mt-4">
+                <span class="skill-badge">MySQL</span>
+                <span class="skill-badge">SQL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools -->
+          <div class="col-md-6 reveal">
+            <div class="skill-card h-100">
+              <div class="skill-card-header">
+                <span class="skill-category-icon"><i class="bi bi-tools" aria-hidden="true"></i></span>
+                <div>
+                  <h3 class="h5 fw-bold text-navy mb-0">Developer Tools</h3>
+                  <span class="small text-secondary-ink">Version control &amp; modern workflows</span>
+                </div>
+              </div>
+
+              <div class="skill-bars mt-4">
+                <div class="skill-meter">
+                  <div class="d-flex justify-content-between mb-1">
+                    <span class="skill-name">Git</span>
+                    <span class="skill-percent">88%</span>
+                  </div>
+                  <div class="progress skill-progress" role="progressbar" aria-label="Git proficiency" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar" data-width="88%"></div>
+                  </div>
+                </div>
+
+                <div class="skill-meter">
+                  <div class="d-flex justify-content-between mb-1">
+                    <span class="skill-name">GitHub</span>
+                    <span class="skill-percent">90%</span>
+                  </div>
+                  <div class="progress skill-progress" role="progressbar" aria-label="GitHub proficiency" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar" data-width="90%"></div>
+                  </div>
+                </div>
+
+                <div class="skill-meter mb-0">
+                  <div class="d-flex justify-content-between mb-1">
+                    <span class="skill-name">VS Code</span>
+                    <span class="skill-percent">95%</span>
+                  </div>
+                  <div class="progress skill-progress" role="progressbar" aria-label="VS Code proficiency" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar" data-width="95%"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="skill-badges mt-4">
+                <span class="skill-badge">Git</span>
+                <span class="skill-badge">GitHub</span>
+                <span class="skill-badge">VS Code</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         F. PROJECTS SECTION
+         CUSTOMIZE: Images, descriptions, GitHub URLs, live demos.
+         ========================================================= -->
+    <section id="projects" class="section-padding section-soft">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04. Featured Projects</span>
+          <h2 class="section-title">Engineering &amp; Research Work</h2>
+          <p class="section-subtitle">
+            Selected software, AI, and multimedia engineering projects built with clean architecture.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Project 1: CODE ARENA -->
+          <div class="col-lg-4 col-md-6 reveal">
+            <article class="project-card h-100 d-flex flex-column">
+              <div class="project-media">
+                <img
+                  src="assets/images/project-code-arena.svg"
+                  alt="CODE ARENA Online Programming Practice Platform interface preview"
+                  class="project-img"
+                  loading="lazy"
+                />
+                <span class="project-category">Full-Stack Web</span>
+              </div>
+              <div class="project-body d-flex flex-column flex-grow-1">
+                <h3 class="project-title">CODE ARENA – Online Programming Practice Platform</h3>
+                <p class="project-desc flex-grow-1">
+                  Interactive coding practice web platform with curated algorithmic problem sets,
+                  automated test-case validation, submission history tracking, and real-time
+                  performance leaderboards.
+                </p>
+
+                <div class="d-flex flex-wrap gap-2 mb-4">
+                  <span class="tech-tag">HTML5</span>
+                  <span class="tech-tag">CSS3</span>
+                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">Bootstrap</span>
+                  <span class="tech-tag">MySQL</span>
+                  <span class="tech-tag">C++</span>
+                </div>
+
+                <div class="d-flex gap-2 mt-auto">
+                  <a
+                    href="https://github.com/ajithc-dev/code-arena"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline-navy flex-fill d-inline-flex align-items-center justify-content-center gap-2"
+                  >
+                    <i class="bi bi-github" aria-hidden="true"></i>
+                    <span>GitHub</span>
+                  </a>
+                  <button
+                    type="button"
+                    class="btn btn-navy flex-fill d-inline-flex align-items-center justify-content-center gap-2 js-demo-btn"
+                    data-project="code-arena"
+                  >
+                    <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                    <span>Live Demo</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 2: Intelligent Urban Traffic Analytics -->
+          <div class="col-lg-4 col-md-6 reveal">
+            <article class="project-card h-100 d-flex flex-column">
+              <div class="project-media">
+                <img
+                  src="assets/images/project-traffic-ai.svg"
+                  alt="Intelligent Urban Traffic Analytics AI adaptive signal dashboard preview"
+                  class="project-img"
+                  loading="lazy"
+                />
+                <span class="project-category">AI &amp; Computer Vision</span>
+              </div>
+              <div class="project-body d-flex flex-column flex-grow-1">
+                <h3 class="project-title">Intelligent Urban Traffic Analytics – AI-Based Adaptive Traffic Signal System</h3>
+                <p class="project-desc flex-grow-1">
+                  Computer-vision traffic management system that detects lane-wise vehicle density
+                  from live camera feeds and dynamically optimizes signal green-phase timings to reduce
+                  urban congestion.
+                </p>
+
+                <div class="d-flex flex-wrap gap-2 mb-4">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">OpenCV</span>
+                  <span class="tech-tag">Machine Learning</span>
+                  <span class="tech-tag">SQL</span>
+                  <span class="tech-tag">JavaScript</span>
+                </div>
+
+                <div class="d-flex gap-2 mt-auto">
+                  <a
+                    href="https://github.com/ajithc-dev/intelligent-urban-traffic-analytics"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline-navy flex-fill d-inline-flex align-items-center justify-content-center gap-2"
+                  >
+                    <i class="bi bi-github" aria-hidden="true"></i>
+                    <span>GitHub</span>
+                  </a>
+                  <button
+                    type="button"
+                    class="btn btn-navy flex-fill d-inline-flex align-items-center justify-content-center gap-2 js-demo-btn"
+                    data-project="traffic-ai"
+                  >
+                    <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                    <span>Live Demo</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 3: HEVC Video Compression -->
+          <div class="col-lg-4 col-md-6 reveal">
+            <article class="project-card h-100 d-flex flex-column">
+              <div class="project-media">
+                <img
+                  src="assets/images/project-hevc.svg"
+                  alt="HEVC Video Compression and Quality Analysis System metrics visualization"
+                  class="project-img"
+                  loading="lazy"
+                />
+                <span class="project-category">Multimedia Systems</span>
+              </div>
+              <div class="project-body d-flex flex-column flex-grow-1">
+                <h3 class="project-title">HEVC-Based Video Compression and Quality Analysis System</h3>
+                <p class="project-desc flex-grow-1">
+                  High-efficiency video encoding and benchmarking suite analyzing H.265/HEVC bitrate
+                  reduction against objective perceptual quality metrics including PSNR and SSIM across
+                  multiple QP presets.
+                </p>
+
+                <div class="d-flex flex-wrap gap-2 mb-4">
+                  <span class="tech-tag">C++</span>
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">H.265 / HEVC</span>
+                  <span class="tech-tag">FFmpeg</span>
+                </div>
+
+                <div class="d-flex gap-2 mt-auto">
+                  <a
+                    href="https://github.com/ajithc-dev/hevc-video-quality-analysis"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline-navy flex-fill d-inline-flex align-items-center justify-content-center gap-2"
+                  >
+                    <i class="bi bi-github" aria-hidden="true"></i>
+                    <span>GitHub</span>
+                  </a>
+                  <button
+                    type="button"
+                    class="btn btn-navy flex-fill d-inline-flex align-items-center justify-content-center gap-2 js-demo-btn"
+                    data-project="hevc-system"
+                  >
+                    <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                    <span>Live Demo</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         G. CERTIFICATIONS & ACHIEVEMENTS SECTION
+         CUSTOMIZE: Add/update certificates & milestones.
+         ========================================================= -->
+    <section id="certifications" class="section-padding section-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05. Certifications &amp; Achievements</span>
+          <h2 class="section-title">Credentials &amp; Milestones</h2>
+          <p class="section-subtitle">
+            Verified technical coursework alongside competitive programming and hackathon recognition.
+          </p>
+        </div>
+
+        <!-- Certifications Row -->
+        <h3 class="h5 fw-bold text-navy mb-3 d-flex align-items-center gap-2 reveal">
+          <i class="bi bi-patch-check-fill text-sky-dark" aria-hidden="true"></i>
+          <span>Certifications</span>
+        </h3>
+
+        <div class="row g-4 mb-5">
+          <div class="col-lg-4 col-md-6 reveal">
+            <article class="cert-card h-100">
+              <div class="cert-icon-wrap">
+                <i class="bi bi-diagram-2-fill" aria-hidden="true"></i>
+              </div>
+              <span class="cert-meta">NPTEL / Coursera &bull; 2025</span>
+              <h4 class="cert-title">Data Structures &amp; Algorithms in C++</h4>
+              <p class="cert-desc">
+                Mastered graphs, dynamic programming, trees, and asymptotic complexity analysis with
+                hands-on algorithmic implementations.
+              </p>
+              <span class="cert-id">Credential ID: CERT-DSA-2025</span>
+            </article>
+          </div>
+
+          <div class="col-lg-4 col-md-6 reveal">
+            <article class="cert-card h-100">
+              <div class="cert-icon-wrap">
+                <i class="bi bi-database-check" aria-hidden="true"></i>
+              </div>
+              <span class="cert-meta">Oracle Academy / HackerRank &bull; 2025</span>
+              <h4 class="cert-title">Database Design &amp; SQL Programming</h4>
+              <p class="cert-desc">
+                Focused on relational modeling, normalization, complex subqueries, indexing, and
+                transaction management in MySQL.
+              </p>
+              <span class="cert-id">Credential ID: CERT-SQL-2025</span>
+            </article>
+          </div>
+
+          <div class="col-lg-4 col-md-6 reveal">
+            <article class="cert-card h-100">
+              <div class="cert-icon-wrap">
+                <i class="bi bi-code-slash" aria-hidden="true"></i>
+              </div>
+              <span class="cert-meta">freeCodeCamp &bull; 2024</span>
+              <h4 class="cert-title">Responsive Web Design &amp; JavaScript</h4>
+              <p class="cert-desc">
+                Completed 300+ hours of semantic HTML5, modern CSS Grid/Flexbox, accessibility, and
+                DOM-driven JavaScript applications.
+              </p>
+              <span class="cert-id">Credential ID: CERT-WEB-2024</span>
+            </article>
+          </div>
+        </div>
+
+        <!-- Achievements Row -->
+        <h3 class="h5 fw-bold text-navy mb-3 d-flex align-items-center gap-2 reveal">
+          <i class="bi bi-trophy-fill text-sky-dark" aria-hidden="true"></i>
+          <span>Achievements</span>
+        </h3>
+
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6 reveal">
+            <article class="achievement-card h-100">
+              <div class="achievement-badge"><i class="bi bi-award-fill" aria-hidden="true"></i></div>
+              <div>
+                <h4 class="h6 fw-bold text-navy mb-1">National Hackathon Finalist</h4>
+                <p class="small text-secondary-ink mb-0">
+                  Shortlisted among top teams for building an adaptive urban traffic optimization
+                  prototype during a 36-hour engineering sprint.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 col-md-6 reveal">
+            <article class="achievement-card h-100">
+              <div class="achievement-badge"><i class="bi bi-lightning-charge-fill" aria-hidden="true"></i></div>
+              <div>
+                <h4 class="h6 fw-bold text-navy mb-1">500+ Coding Problems Solved</h4>
+                <p class="small text-secondary-ink mb-0">
+                  Solved over 500 algorithmic challenges across LeetCode, HackerRank, and CodeChef
+                  in C++ and Python.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 col-md-6 reveal">
+            <article class="achievement-card h-100">
+              <div class="achievement-badge"><i class="bi bi-stars" aria-hidden="true"></i></div>
+              <div>
+                <h4 class="h6 fw-bold text-navy mb-1">Academic Excellence &amp; Dean's List</h4>
+                <p class="small text-secondary-ink mb-0">
+                  Maintained top-5% departmental standing throughout B.Tech Computer Science
+                  semesters (8.85 CGPA).
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         H. CONTACT SECTION
+         CUSTOMIZE: Email, LinkedIn, GitHub handles.
+         ========================================================= -->
+    <section id="contact" class="section-padding section-soft">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">06. Contact</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">
+            Interested in internship opportunities, software projects, or technical collaborations?
+            Send a message below.
+          </p>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <!-- Contact Information Panel -->
+          <div class="col-lg-5 reveal">
+            <div class="contact-info-panel h-100 p-4 p-lg-5 d-flex flex-column justify-content-between">
+              <div>
+                <h3 class="h4 fw-bold text-white mb-3">Contact Information</h3>
+                <p class="text-slate-light mb-4">
+                  Feel free to reach out directly via email or connect through GitHub and LinkedIn.
+                  I typically respond within 24 hours.
+                </p>
+
+                <div class="d-flex flex-column gap-3 mb-4">
+                  <div class="contact-channel">
+                    <span class="channel-icon"><i class="bi bi-envelope-fill" aria-hidden="true"></i></span>
+                    <div class="flex-grow-1">
+                      <span class="channel-label">Email</span>
+                      <div class="d-flex align-items-center justify-content-between gap-2 flex-wrap">
+                        <a href="mailto:ajith.c@example.edu" class="channel-link" id="contactEmailText">
+                          ajith.c@example.edu
+                        </a>
+                        <button
+                          type="button"
+                          class="btn btn-copy-email"
+                          id="copyEmailBtn"
+                          aria-label="Copy email address"
+                          title="Copy email"
+                        >
+                          <i class="bi bi-clipboard" aria-hidden="true"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="contact-channel">
+                    <span class="channel-icon"><i class="bi bi-linkedin" aria-hidden="true"></i></span>
+                    <div>
+                      <span class="channel-label">LinkedIn</span>
+                      <a
+                        href="https://www.linkedin.com/in/ajithc-dev"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="channel-link d-block"
+                      >
+                        linkedin.com/in/ajithc-dev
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="contact-channel">
+                    <span class="channel-icon"><i class="bi bi-github" aria-hidden="true"></i></span>
+                    <div>
+                      <span class="channel-label">GitHub</span>
+                      <a
+                        href="https://github.com/ajithc-dev"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="channel-link d-block"
+                      >
+                        github.com/ajithc-dev
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="availability-note">
+                <i class="bi bi-check-circle-fill text-sky me-2" aria-hidden="true"></i>
+                <span>Open to SDE Internships &amp; Collaborative Projects</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="col-lg-7 reveal">
+            <div class="surface-card h-100 p-4 p-lg-5">
+              <form id="contactForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="contactName" class="form-label fw-semibold text-navy">
+                      Full Name <span class="text-danger" aria-hidden="true">*</span>
+                    </label>
+                    <input
+                      type="text"
+                      class="form-control custom-input"
+                      id="contactName"
+                      name="name"
+                      placeholder="e.g., Priya Nair"
+                      required
+                      minlength="2"
+                      autocomplete="name"
+                    />
+                    <div class="invalid-feedback" id="nameError">
+                      Please enter your full name (at least 2 characters).
+                    </div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="contactEmail" class="form-label fw-semibold text-navy">
+                      Email Address <span class="text-danger" aria-hidden="true">*</span>
+                    </label>
+                    <input
+                      type="email"
+                      class="form-control custom-input"
+                      id="contactEmail"
+                      name="email"
+                      placeholder="e.g., name@company.com"
+                      required
+                      autocomplete="email"
+                    />
+                    <div class="invalid-feedback" id="emailError">
+                      Please enter a valid email address.
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="contactSubject" class="form-label fw-semibold text-navy">
+                      Subject <span class="text-danger" aria-hidden="true">*</span>
+                    </label>
+                    <input
+                      type="text"
+                      class="form-control custom-input"
+                      id="contactSubject"
+                      name="subject"
+                      placeholder="e.g., Software Engineering Internship Opportunity"
+                      required
+                      minlength="3"
+                    />
+                    <div class="invalid-feedback" id="subjectError">
+                      Please enter a subject (at least 3 characters).
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="contactMessage" class="form-label fw-semibold text-navy">
+                      Message <span class="text-danger" aria-hidden="true">*</span>
+                    </label>
+                    <textarea
+                      class="form-control custom-input"
+                      id="contactMessage"
+                      name="message"
+                      rows="5"
+                      placeholder="Write your message here..."
+                      required
+                      minlength="10"
+                    ></textarea>
+                    <div class="invalid-feedback" id="messageError">
+                      Please enter a message of at least 10 characters.
+                    </div>
+                  </div>
+
+                  <div class="col-12 pt-2">
+                    <button
+                      type="submit"
+                      class="btn btn-sky btn-lg px-4 d-inline-flex align-items-center gap-2"
+                      id="submitContactBtn"
+                    >
+                      <i class="bi bi-send-fill" aria-hidden="true"></i>
+                      <span>Send Message</span>
+                    </button>
+                  </div>
+
+                  <!-- Accessible Form Status Banner -->
+                  <div class="col-12">
+                    <div
+                      id="formFeedback"
+                      class="alert d-none mt-2 mb-0"
+                      role="status"
+                      aria-live="polite"
+                    ></div>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       I. FOOTER
+       ========================================================= -->
+  <footer class="site-footer py-4">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+        <p class="mb-0 text-slate-light small">
+          &copy; <span id="currentYear">2026</span> <strong>Ajith C</strong>. All rights reserved.
+          <span class="mx-2 opacity-50" aria-hidden="true">|</span>
+          <a href="admin-login.html" class="text-sky text-decoration-none">Admin Portal</a>
+        </p>
+
+        <div class="d-flex align-items-center gap-2" aria-label="Footer Social Links">
+          <a
+            href="https://github.com/ajithc-dev"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-social-link"
+            aria-label="GitHub"
+            title="GitHub"
+          >
+            <i class="bi bi-github" aria-hidden="true"></i>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/ajithc-dev"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-social-link"
+            aria-label="LinkedIn"
+            title="LinkedIn"
+          >
+            <i class="bi bi-linkedin" aria-hidden="true"></i>
+          </a>
+          <a
+            href="mailto:ajith.c@example.edu"
+            class="footer-social-link"
+            aria-label="Email"
+            title="Email"
+          >
+            <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <button
+          type="button"
+          class="btn btn-footer-top js-back-to-top d-inline-flex align-items-center gap-2"
+          aria-label="Back to top"
+        >
+          <span>Back to Top</span>
+          <i class="bi bi-arrow-up" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button
+    type="button"
+    id="floatingTopBtn"
+    class="floating-top-btn js-back-to-top"
+    aria-label="Scroll back to top"
+    title="Back to Top"
+  >
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Interactive Live Demo Preview Modal -->
+  <div
+    class="modal fade"
+    id="projectDemoModal"
+    tabindex="-1"
+    aria-labelledby="projectDemoModalLabel"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content border-0 shadow-lg overflow-hidden">
+        <div class="modal-header bg-navy text-white border-0">
+          <div>
+            <span class="badge bg-sky-soft text-sky mb-1" id="modalCategory">Project Preview</span>
+            <h3 class="modal-title h5 fw-bold mb-0" id="projectDemoModalLabel">Project Title</h3>
+          </div>
+          <button
+            type="button"
+            class="btn-close btn-close-white"
+            data-bs-dismiss="modal"
+            aria-label="Close modal"
+          ></button>
+        </div>
+        <div class="modal-body p-4">
+          <img
+            id="modalImage"
+            src=""
+            alt="Project preview illustration"
+            class="img-fluid rounded-3 mb-3 w-100 modal-preview-img"
+          />
+          <p id="modalSummary" class="text-secondary-ink mb-3"></p>
+          <h4 class="h6 fw-bold text-navy mb-2">Key Technical Highlights</h4>
+          <ul id="modalHighlights" class="mb-3 text-secondary-ink small"></ul>
+          <div id="modalTechTags" class="d-flex flex-wrap gap-2"></div>
+        </div>
+        <div class="modal-footer bg-light border-0 justify-content-between">
+          <a
+            id="modalGithubLink"
+            href="https://github.com/ajithc-dev"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline-navy d-inline-flex align-items-center gap-2"
+          >
+            <i class="bi bi-github" aria-hidden="true"></i>
+            <span>View Source on GitHub</span>
+          </a>
+          <button type="button" class="btn btn-navy" data-bs-dismiss="modal">Close Preview</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+    defer
+  ></script>
+
+  <!-- Custom JavaScript -->
+  <script src="script.js" defer></script>
+</body>
+</html>

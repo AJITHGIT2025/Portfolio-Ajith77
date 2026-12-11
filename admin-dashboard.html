@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Admin Dashboard for managing resume and portfolio content." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#0a192f" />
+
+  <title>Admin Dashboard | Portfolio Manager — Ajith C</title>
+
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a192f'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='28' fill='%2338bdf8'%3EAC%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap 5 & Icons -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+
+  <link rel="stylesheet" href="admin-dashboard.css" />
+</head>
+<body class="dashboard-body is-auth-checking">
+  <!-- Auth Loading Overlay -->
+  <div id="authGateOverlay" class="auth-gate-overlay" aria-live="polite">
+    <div class="text-center text-white">
+      <div class="spinner-border text-sky mb-3" role="status" aria-hidden="true"></div>
+      <p class="mb-0 fw-semibold">Verifying administrator session...</p>
+    </div>
+  </div>
+
+  <div class="dashboard-shell">
+    <!-- Sidebar Navigation -->
+    <aside class="dashboard-sidebar" id="dashboardSidebar" aria-label="Dashboard Navigation">
+      <div class="sidebar-brand d-flex align-items-center justify-content-between">
+        <a href="index.html" class="d-flex align-items-center gap-2 text-decoration-none">
+          <span class="brand-mark" aria-hidden="true">AC</span>
+          <div>
+            <span class="d-block text-white fw-bold lh-1">Admin Portal</span>
+            <small class="text-sky font-mono">Portfolio CMS</small>
+          </div>
+        </a>
+        <button
+          type="button"
+          class="btn btn-sm text-white d-lg-none"
+          id="closeSidebarBtn"
+          aria-label="Close navigation sidebar"
+        >
+          <i class="bi bi-x-lg" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav mt-3">
+        <button type="button" class="sidebar-link active" data-panel="overview">
+          <i class="bi bi-grid-1x2-fill" aria-hidden="true"></i>
+          <span>Dashboard Overview</span>
+        </button>
+        <button type="button" class="sidebar-link" data-panel="profile">
+          <i class="bi bi-person-vcard-fill" aria-hidden="true"></i>
+          <span>Edit Profile</span>
+        </button>
+        <button type="button" class="sidebar-link" data-panel="education">
+          <i class="bi bi-mortarboard-fill" aria-hidden="true"></i>
+          <span>Manage Education</span>
+        </button>
+        <button type="button" class="sidebar-link" data-panel="skills">
+          <i class="bi bi-cpu-fill" aria-hidden="true"></i>
+          <span>Technical Skills</span>
+        </button>
+        <button type="button" class="sidebar-link" data-panel="projects">
+          <i class="bi bi-kanban-fill" aria-hidden="true"></i>
+          <span>Manage Projects</span>
+        </button>
+        <button type="button" class="sidebar-link" data-panel="certifications">
+          <i class="bi bi-patch-check-fill" aria-hidden="true"></i>
+          <span>Certifications</span>
+        </button>
+        <button type="button" class="sidebar-link" data-panel="contact">
+          <i class="bi bi-envelope-at-fill" aria-hidden="true"></i>
+          <span>Contact Info</span>
+        </button>
+        <button type="button" class="sidebar-link" data-panel="resume">
+          <i class="bi bi-file-earmark-pdf-fill" aria-hidden="true"></i>
+          <span>Upload Resume PDF</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer mt-auto">
+        <a
+          href="index.html"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-outline-sky btn-sm w-100 mb-2 d-inline-flex align-items-center justify-content-center gap-2"
+        >
+          <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+          <span>View Live Website</span>
+        </a>
+        <button
+          type="button"
+          id="sidebarLogoutBtn"
+          class="btn btn-logout btn-sm w-100 d-inline-flex align-items-center justify-content-center gap-2 js-logout-btn"
+        >
+          <i class="bi bi-box-arrow-right" aria-hidden="true"></i>
+          <span>Logout</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="dashboard-main">
+      <!-- Top Bar -->
+      <header class="dashboard-topbar">
+        <div class="d-flex align-items-center gap-3">
+          <button
+            type="button"
+            class="btn btn-outline-navy btn-sm d-lg-none"
+            id="openSidebarBtn"
+            aria-label="Open navigation menu"
+          >
+            <i class="bi bi-list fs-5" aria-hidden="true"></i>
+          </button>
+          <div>
+            <h1 class="h5 fw-bold text-navy mb-0" id="panelHeading">Dashboard Overview</h1>
+            <small class="text-secondary-ink" id="panelSubheading">
+              Manage your resume content, projects, and PDF document.
+            </small>
+          </div>
+        </div>
+
+        <div class="d-flex align-items-center gap-3">
+          <div class="admin-user-pill d-none d-sm-inline-flex align-items-center gap-2">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="adminUserLabel" class="fw-semibold">admin</span>
+          </div>
+          <button
+            type="button"
+            id="topbarLogoutBtn"
+            class="btn btn-navy btn-sm px-3 d-inline-flex align-items-center gap-2 js-logout-btn"
+          >
+            <i class="bi bi-box-arrow-right" aria-hidden="true"></i>
+            <span>Logout</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Global Toast / Status Banner -->
+      <div class="px-3 px-lg-4 pt-3">
+        <div id="dashboardToast" class="alert d-none mb-0" role="status" aria-live="polite"></div>
+      </div>
+
+      <!-- Panels Content -->
+      <main class="dashboard-content p-3 p-lg-4">
+        <!-- 1. OVERVIEW PANEL -->
+        <section id="panel-overview" class="dashboard-panel">
+          <div class="row g-3 mb-4">
+            <div class="col-sm-6 col-xl-3">
+              <div class="stat-card">
+                <div class="stat-icon"><i class="bi bi-kanban-fill" aria-hidden="true"></i></div>
+                <div>
+                  <span class="stat-label">Projects</span>
+                  <strong class="stat-value" id="statProjectsCount">3</strong>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-xl-3">
+              <div class="stat-card">
+                <div class="stat-icon"><i class="bi bi-cpu-fill" aria-hidden="true"></i></div>
+                <div>
+                  <span class="stat-label">Skill Categories</span>
+                  <strong class="stat-value" id="statSkillsCount">4</strong>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-xl-3">
+              <div class="stat-card">
+                <div class="stat-icon"><i class="bi bi-mortarboard-fill" aria-hidden="true"></i></div>
+                <div>
+                  <span class="stat-label">Education Entries</span>
+                  <strong class="stat-value" id="statEducationCount">3</strong>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-xl-3">
+              <div class="stat-card">
+                <div class="stat-icon"><i class="bi bi-patch-check-fill" aria-hidden="true"></i></div>
+                <div>
+                  <span class="stat-label">Certifications</span>
+                  <strong class="stat-value" id="statCertsCount">3</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-lg-7">
+              <div class="dash-card p-4 h-100">
+                <h2 class="h6 fw-bold text-navy mb-3">Quick Actions</h2>
+                <div class="row g-2">
+                  <div class="col-sm-6">
+                    <button type="button" class="quick-action-btn w-100 js-jump-panel" data-panel="profile">
+                      <i class="bi bi-person-vcard text-sky-dark" aria-hidden="true"></i>
+                      <span>Edit Profile &amp; Bio</span>
+                    </button>
+                  </div>
+                  <div class="col-sm-6">
+                    <button type="button" class="quick-action-btn w-100 js-jump-panel" data-panel="projects">
+                      <i class="bi bi-kanban text-sky-dark" aria-hidden="true"></i>
+                      <span>Manage Projects</span>
+                    </button>
+                  </div>
+                  <div class="col-sm-6">
+                    <button type="button" class="quick-action-btn w-100 js-jump-panel" data-panel="skills">
+                      <i class="bi bi-sliders text-sky-dark" aria-hidden="true"></i>
+                      <span>Update Technical Skills</span>
+                    </button>
+                  </div>
+                  <div class="col-sm-6">
+                    <button type="button" class="quick-action-btn w-100 js-jump-panel" data-panel="resume">
+                      <i class="bi bi-file-earmark-arrow-up text-sky-dark" aria-hidden="true"></i>
+                      <span>Upload New Resume PDF</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-5">
+              <div class="dash-card dash-card-navy p-4 h-100 text-white">
+                <h2 class="h6 fw-bold mb-3 d-flex align-items-center gap-2">
+                  <i class="bi bi-shield-lock-fill text-sky" aria-hidden="true"></i>
+                  <span>Active Session Status</span>
+                </h2>
+                <ul class="list-unstyled small mb-3 text-slate-light">
+                  <li class="mb-2">Signed in as: <strong class="text-white" id="sessionUserDisplay">—</strong></li>
+                  <li class="mb-2">Cookie Mode: <strong class="text-sky">HTTP-Only + Signed</strong></li>
+                  <li>Resume File: <strong class="text-white" id="overviewResumeStatus">Checking...</strong></li>
+                </ul>
+                <a href="index.html" target="_blank" rel="noopener noreferrer" class="btn btn-sky btn-sm">
+                  Open Public Portfolio
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. EDIT PROFILE PANEL -->
+        <section id="panel-profile" class="dashboard-panel d-none">
+          <div class="dash-card p-4">
+            <form id="profileForm" class="row g-3">
+              <div class="col-md-6">
+                <label for="profName" class="form-label fw-semibold">Full Name</label>
+                <input type="text" class="form-control" id="profName" required />
+              </div>
+              <div class="col-md-3">
+                <label for="profInitials" class="form-label fw-semibold">Logo Initials</label>
+                <input type="text" class="form-control" id="profInitials" maxlength="4" />
+              </div>
+              <div class="col-md-3">
+                <label for="profGreeting" class="form-label fw-semibold">Greeting</label>
+                <input type="text" class="form-control" id="profGreeting" />
+              </div>
+              <div class="col-md-6">
+                <label for="profTitle" class="form-label fw-semibold">Professional Title</label>
+                <input type="text" class="form-control" id="profTitle" required />
+              </div>
+              <div class="col-md-6">
+                <label for="profAvailability" class="form-label fw-semibold">Availability Badge</label>
+                <input type="text" class="form-control" id="profAvailability" />
+              </div>
+              <div class="col-12">
+                <label for="profHeroSummary" class="form-label fw-semibold">Hero Short Introduction</label>
+                <textarea class="form-control" id="profHeroSummary" rows="2"></textarea>
+              </div>
+              <div class="col-12">
+                <label for="profAbout1" class="form-label fw-semibold">About Me — Paragraph 1</label>
+                <textarea class="form-control" id="profAbout1" rows="3"></textarea>
+              </div>
+              <div class="col-12">
+                <label for="profAbout2" class="form-label fw-semibold">About Me — Paragraph 2</label>
+                <textarea class="form-control" id="profAbout2" rows="3"></textarea>
+              </div>
+              <div class="col-md-4">
+                <label for="profLocation" class="form-label fw-semibold">Location</label>
+                <input type="text" class="form-control" id="profLocation" required />
+              </div>
+              <div class="col-md-4">
+                <label for="profDegree" class="form-label fw-semibold">Degree</label>
+                <input type="text" class="form-control" id="profDegree" required />
+              </div>
+              <div class="col-md-4">
+                <label for="profFocus" class="form-label fw-semibold">Focus Area</label>
+                <input type="text" class="form-control" id="profFocus" />
+              </div>
+              <div class="col-12 pt-2">
+                <button type="submit" class="btn btn-navy px-4">
+                  <i class="bi bi-check2-circle me-1" aria-hidden="true"></i> Save Profile
+                </button>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <!-- 3. MANAGE EDUCATION PANEL -->
+        <section id="panel-education" class="dashboard-panel d-none">
+          <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+            <p class="mb-0 text-secondary-ink small">Add, update, or remove academic qualifications.</p>
+            <div class="d-flex gap-2">
+              <button type="button" class="btn btn-outline-navy btn-sm" id="addEducationBtn">
+                <i class="bi bi-plus-lg me-1" aria-hidden="true"></i> Add Education
+              </button>
+              <button type="button" class="btn btn-navy btn-sm" id="saveEducationBtn">
+                <i class="bi bi-save me-1" aria-hidden="true"></i> Save All Changes
+              </button>
+            </div>
+          </div>
+          <div id="educationListContainer" class="d-flex flex-column gap-3"></div>
+        </section>
+
+        <!-- 4. MANAGE SKILLS PANEL -->
+        <section id="panel-skills" class="dashboard-panel d-none">
+          <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+            <p class="mb-0 text-secondary-ink small">Edit skill names and proficiency percentages across categories.</p>
+            <button type="button" class="btn btn-navy btn-sm" id="saveSkillsBtn">
+              <i class="bi bi-save me-1" aria-hidden="true"></i> Save Skills
+            </button>
+          </div>
+          <div id="skillsListContainer" class="row g-3"></div>
+        </section>
+
+        <!-- 5. MANAGE PROJECTS PANEL -->
+        <section id="panel-projects" class="dashboard-panel d-none">
+          <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+            <p class="mb-0 text-secondary-ink small">Update project titles, descriptions, tech stacks, and GitHub URLs.</p>
+            <div class="d-flex gap-2">
+              <button type="button" class="btn btn-outline-navy btn-sm" id="addProjectBtn">
+                <i class="bi bi-plus-lg me-1" aria-hidden="true"></i> Add Project
+              </button>
+              <button type="button" class="btn btn-navy btn-sm" id="saveProjectsBtn">
+                <i class="bi bi-save me-1" aria-hidden="true"></i> Save Projects
+              </button>
+            </div>
+          </div>
+          <div id="projectsListContainer" class="d-flex flex-column gap-3"></div>
+        </section>
+
+        <!-- 6. MANAGE CERTIFICATIONS & ACHIEVEMENTS PANEL -->
+        <section id="panel-certifications" class="dashboard-panel d-none">
+          <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+            <p class="mb-0 text-secondary-ink small">Manage certifications and achievement highlights.</p>
+            <div class="d-flex gap-2">
+              <button type="button" class="btn btn-outline-navy btn-sm" id="addCertBtn">
+                <i class="bi bi-plus-lg me-1" aria-hidden="true"></i> Add Certification
+              </button>
+              <button type="button" class="btn btn-outline-navy btn-sm" id="addAchievementBtn">
+                <i class="bi bi-trophy me-1" aria-hidden="true"></i> Add Achievement
+              </button>
+              <button type="button" class="btn btn-navy btn-sm" id="saveCertsBtn">
+                <i class="bi bi-save me-1" aria-hidden="true"></i> Save Changes
+              </button>
+            </div>
+          </div>
+          <h2 class="h6 fw-bold text-navy mb-2">Certifications</h2>
+          <div id="certsListContainer" class="d-flex flex-column gap-3 mb-4"></div>
+          <h2 class="h6 fw-bold text-navy mb-2">Achievements</h2>
+          <div id="achievementsListContainer" class="d-flex flex-column gap-3"></div>
+        </section>
+
+        <!-- 7. MANAGE CONTACT INFO PANEL -->
+        <section id="panel-contact" class="dashboard-panel d-none">
+          <div class="dash-card p-4">
+            <form id="contactInfoForm" class="row g-3">
+              <div class="col-md-6">
+                <label for="cfgEmail" class="form-label fw-semibold">Public Contact Email</label>
+                <input type="email" class="form-control" id="cfgEmail" required />
+              </div>
+              <div class="col-md-6">
+                <label for="cfgGithub" class="form-label fw-semibold">GitHub Profile URL</label>
+                <input type="url" class="form-control" id="cfgGithub" required />
+              </div>
+              <div class="col-md-6">
+                <label for="cfgLinkedin" class="form-label fw-semibold">LinkedIn Profile URL</label>
+                <input type="url" class="form-control" id="cfgLinkedin" required />
+              </div>
+              <div class="col-md-6">
+                <label for="cfgAvailabilityNote" class="form-label fw-semibold">Availability Banner Note</label>
+                <input type="text" class="form-control" id="cfgAvailabilityNote" />
+              </div>
+              <div class="col-12 pt-2">
+                <button type="submit" class="btn btn-navy px-4">
+                  <i class="bi bi-check2-circle me-1" aria-hidden="true"></i> Save Contact Info
+                </button>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <!-- 8. UPLOAD / REPLACE RESUME PDF PANEL -->
+        <section id="panel-resume" class="dashboard-panel d-none">
+          <div class="row g-4">
+            <div class="col-lg-7">
+              <div class="dash-card p-4">
+                <h2 class="h6 fw-bold text-navy mb-2">Upload / Replace Resume PDF</h2>
+                <p class="small text-secondary-ink mb-3">
+                  Uploading a PDF here replaces <code>assets/resume.pdf</code>, which powers the
+                  Download Resume button on the public portfolio. Maximum size: 5 MB.
+                </p>
+
+                <form id="resumeUploadForm">
+                  <div class="mb-3">
+                    <label for="resumeFileInput" class="form-label fw-semibold">Select PDF File</label>
+                    <input
+                      type="file"
+                      class="form-control"
+                      id="resumeFileInput"
+                      accept="application/pdf,.pdf"
+                      required
+                    />
+                  </div>
+                  <button type="submit" class="btn btn-navy px-4" id="uploadResumeBtn">
+                    <i class="bi bi-cloud-arrow-up-fill me-2" aria-hidden="true"></i>
+                    <span>Upload Resume PDF</span>
+                  </button>
+                </form>
+              </div>
+            </div>
+
+            <div class="col-lg-5">
+              <div class="dash-card p-4 h-100">
+                <h2 class="h6 fw-bold text-navy mb-3">Current Resume File</h2>
+                <div class="p-3 rounded-3 bg-light border mb-3">
+                  <div class="d-flex align-items-center gap-3">
+                    <i class="bi bi-file-earmark-pdf-fill fs-2 text-danger" aria-hidden="true"></i>
+                    <div>
+                      <div class="fw-semibold text-navy">assets/resume.pdf</div>
+                      <small class="text-secondary-ink d-block" id="resumeMetaDetails">Loading...</small>
+                    </div>
+                  </div>
+                </div>
+                <a
+                  href="assets/resume.pdf"
+                  download="Ajith_C_Resume.pdf"
+                  class="btn btn-outline-navy btn-sm d-inline-flex align-items-center gap-2"
+                >
+                  <i class="bi bi-download" aria-hidden="true"></i>
+                  <span>Download Current PDF</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+    defer
+  ></script>
+  <script src="admin-dashboard.js" defer></script>
+</body>
+</html>
